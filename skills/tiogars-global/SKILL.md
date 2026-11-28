@@ -8,3 +8,18 @@ description: Global skill for tiogars
 This skill provides global information about me, tiogars.
 
 My project repositories are hosted by [Github](https://github.com/tiogars).
+
+## Convention
+
+Each project repository follows a consistent structure and naming convention to ensure clarity and maintainability.
+
+- Add a `README.md` file to each repository to provide an overview and documentation for the project.
+- Include a `Makefile` to automate common tasks such as building, testing, and code quality checks.
+- Use consistent naming conventions for directories and files to improve readability and maintainability.
+- In README.md, must be present :
+  - A brief description of the project.
+  - Badges for build status, code coverage, and other relevant metrics.
+  - Links to relevant resources, such as the Github repository.
+  - Instructions for setting up and running the project.
+  - Usage examples or documentation for the project.
+  - Information about the project's structure and conventions.
