@@ -27,3 +27,34 @@ Les sous-dossiers suivants permettent d'identifier facilement les différents ty
 - pages
 - prints
 - routes
+
+## React
+
+En React, il faut maintenir ces principes :
+
+- Utiliser des composants fonctionnels et des hooks pour gérer l'état et les effets secondaires.
+- Utiliser les arrow functions pour définir les composants fonctionnels.
+- Définir des props claires et typées pour chaque composant afin de garantir la réutilisabilité et la maintenabilité.
+
+### Dépendances
+
+Voici les dépendances préférées si besoin d'implémenter des fonctionnalités React :
+
+- @emotion/react
+- @emotion/styled
+- @mui/icons-material
+- @mui/material
+- @mui/x-charts
+- @mui/x-date-pickers
+- @mui/x-data-grid
+- @mui/x-scheduler
+- @mui/x-tree-view
+- @reduxjs/toolkit
+- react
+- react-dom
+- react-router-dom
+- prop-types
+- axios
+- styled-components
+- react-hook-form
+- luxon
