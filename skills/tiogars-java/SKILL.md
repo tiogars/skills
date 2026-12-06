@@ -75,3 +75,7 @@ Utiliser les rapports Maven suivant pour obtenir des informations sur la qualit�
 ### @Autowired
 
 Au lieu d'utiliser l'annotation `@Autowired` pour injecter les dépendances, il est recommandé d'utiliser l'injection par constructeur. Cela permet de rendre les dépendances explicites et facilite les tests unitaires.
+
+### @RestController
+
+Si toutes les méthodes d'un contrôleur partage le même chemin de base, il est recommandé d'utiliser l'annotation `@RequestMapping` au niveau de la classe pour définir ce chemin commun. Cela permet de centraliser la configuration des routes et de rendre le code plus lisible.
