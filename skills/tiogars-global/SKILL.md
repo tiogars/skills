@@ -23,3 +23,13 @@ Each project repository follows a consistent structure and naming convention to 
   - Instructions for setting up and running the project.
   - Usage examples or documentation for the project.
   - Information about the project's structure and conventions.
+
+## Conformité spécifications et développement
+
+Il est important de s'assurer que chaque projet respecte les spécifications définies et suit les bonnes pratiques de développement. Cela inclut :
+
+- La vérification de la conformité aux exigences fonctionnelles et techniques.
+- L'application des conventions de codage et des standards de qualité.
+- La réalisation de tests pour garantir la fiabilité et la robustesse du code.
+- La documentation des décisions techniques et des choix de conception.
+- La revue de code pour maintenir un niveau de qualité élevé et partager les connaissances au sein de l'équipe.

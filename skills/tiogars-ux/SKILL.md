@@ -27,6 +27,15 @@ Les sous-dossiers suivants permettent d'identifier facilement les différents ty
 - pages
 - prints
 - routes
+- themes
+
+## Thèmes ou charte graphique
+
+Faire en sorte que les thèmes et la charte graphique soient appliqués de manière cohérente à l'ensemble des composants et pages du projet. Cela inclut la définition des couleurs, typographies, espacements et autres éléments visuels réutilisables.
+
+L'objectif est que l'ensemble des composants et pages du projet respecte une identité visuelle cohérente et harmonieuse, facilitant ainsi l'expérience utilisateur et la reconnaissance de la marque.
+
+Il faut également faciliter la déclinaison des thèmes en isolant les variables et styles réutilisables, afin de pouvoir adapter facilement l'apparence du projet selon les besoins.
 
 ## React
 
