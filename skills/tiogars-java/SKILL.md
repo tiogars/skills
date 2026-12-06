@@ -69,3 +69,9 @@ Utiliser les rapports Maven suivant pour obtenir des informations sur la qualit�
 - dependency-check : pour analyser les dépendances et détecter les vulnérabilités de sécurité.
 - javadoc : pour générer la documentation Java à partir des commentaires dans le code.
 - jxr : pour générer des rapports sur l'historique des sources et les changements dans le code.
+
+## Spring boot
+
+### @Autowired
+
+Au lieu d'utiliser l'annotation `@Autowired` pour injecter les dépendances, il est recommandé d'utiliser l'injection par constructeur. Cela permet de rendre les dépendances explicites et facilite les tests unitaires.
