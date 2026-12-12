@@ -37,6 +37,14 @@ L'objectif est que l'ensemble des composants et pages du projet respecte une ide
 
 Il faut également faciliter la déclinaison des thèmes en isolant les variables et styles réutilisables, afin de pouvoir adapter facilement l'apparence du projet selon les besoins.
 
+## Logo des applications web
+
+Lors de la réalisation d'une application web, proposer un logo cohérent avec son identité visuelle et lisible même en petite taille.
+
+Décliner et intégrer ce logo comme icône de l'application : fournir un favicon adapté aux navigateurs, notamment un fichier ICO contenant des tailles 16 × 16 et 32 × 32, et le référencer dans le HTML. Si l'application est installable, déclarer également dans son manifeste des icônes PNG adaptées, notamment en 192 × 192 et 512 × 512, et référencer ce manifeste dans le HTML.
+
+Vérifier l'affichage du logo dans un onglet de navigateur et dans la barre des tâches Windows, notamment lorsque le site ou l'application installée y est épinglé.
+
 ## Affichage de la stack technique
 
 Lorsque l'application est une application web affichable en mode desktop, le bas de page doit afficher la stack technique utilisée pour le projet, afin de fournir une vue d'ensemble des technologies et bibliothèques intégrées.
