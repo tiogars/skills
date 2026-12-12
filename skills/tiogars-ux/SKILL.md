@@ -37,6 +37,10 @@ L'objectif est que l'ensemble des composants et pages du projet respecte une ide
 
 Il faut également faciliter la déclinaison des thèmes en isolant les variables et styles réutilisables, afin de pouvoir adapter facilement l'apparence du projet selon les besoins.
 
+## Affichage de la stack technique
+
+Lorsque l'application est une application web affichable en mode desktop, le bas de page doit afficher la stack technique utilisée pour le projet, afin de fournir une vue d'ensemble des technologies et bibliothèques intégrées.
+
 ## React
 
 En React, il faut maintenir ces principes :
