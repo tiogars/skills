@@ -41,6 +41,10 @@ Il faut également faciliter la déclinaison des thèmes en isolant les variable
 
 Lorsque l'application est une application web affichable en mode desktop, le bas de page doit afficher la stack technique utilisée pour le projet, afin de fournir une vue d'ensemble des technologies et bibliothèques intégrées.
 
+## Références au dépôt Github
+
+Le dépôt Github du projet doit être référencé de manière claire et accessible, afin de faciliter la collaboration et le suivi des modifications. Il est recommandé d'inclure un lien vers le dépôt dans la documentation du projet et de maintenir une structure de branches cohérente. Il faut également un lien vers les issues du projet pour suivre les bugs et les demandes de fonctionnalités.
+
 ## React
 
 En React, il faut maintenir ces principes :
