@@ -49,9 +49,16 @@ Vérifier l'affichage du logo dans un onglet de navigateur et dans la barre des 
 
 Lorsque l'application est une application web affichable en mode desktop, le bas de page doit afficher la stack technique utilisée pour le projet, afin de fournir une vue d'ensemble des technologies et bibliothèques intégrées.
 
-## Références au dépôt Github
+## Références au dépôt GitHub
 
-Le dépôt Github du projet doit être référencé de manière claire et accessible, afin de faciliter la collaboration et le suivi des modifications. Il est recommandé d'inclure un lien vers le dépôt dans la documentation du projet et de maintenir une structure de branches cohérente. Il faut également un lien vers les issues du projet pour suivre les bugs et les demandes de fonctionnalités.
+Lors de la conception d'une application web, intégrer dans son interface deux liens clairement identifiés et accessibles, par exemple dans le pied de page ou le menu d'aide :
+
+- « Dépôt GitHub » vers le dépôt associé à l'application : `https://github.com/<propriétaire>/<dépôt>`.
+- « Signaler un problème ou proposer une amélioration » vers les issues de ce même dépôt : `https://github.com/<propriétaire>/<dépôt>/issues`, afin de recueillir les retours des utilisateurs, les bugs et les demandes de fonctionnalités.
+
+Utiliser l'URL réelle du dépôt du projet, sans conserver les valeurs d'exemple. Si elle n'est pas connue, la demander avant d'intégrer les liens. Vérifier que les deux liens sont accessibles au clavier, fonctionnent sur mobile comme sur desktop et pointent vers le bon dépôt et ses issues.
+
+Référencer également le dépôt et ses issues dans la documentation du projet ; ces liens ne remplacent pas ceux de l'interface. Pour un dépôt privé, vérifier que les utilisateurs visés disposent des droits d'accès nécessaires.
 
 ## React
 
