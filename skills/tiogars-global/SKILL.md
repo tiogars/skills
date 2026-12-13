@@ -24,6 +24,10 @@ Each project repository follows a consistent structure and naming convention to 
   - Usage examples or documentation for the project.
   - Information about the project's structure and conventions.
 
+## Dependabot
+
+Lorsque la stack technique est précisée, proposer de configurer Dependabot dans `.github/dependabot.yml` pour maintenir les dépendances à jour. Adapter les écosystèmes aux gestionnaires de dépendances réellement utilisés par le projet et inclure `github-actions` si le projet utilise des workflows GitHub Actions. Définir les répertoires et la fréquence de mise à jour adaptés au projet, en conservant la configuration existante le cas échéant.
+
 ## Conformité spécifications et développement
 
 Il est important de s'assurer que chaque projet respecte les spécifications définies et suit les bonnes pratiques de développement. Cela inclut :
